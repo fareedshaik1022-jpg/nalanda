@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Restaurant Menu</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f8f8;
+            margin: 0;
+            padding: 0;
+        }
+
+        .menu-container {
+            width: 70%;
+            margin: 40px auto;
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+
+        .section {
+            margin-top: 30px;
+        }
+
+        .section h2 {
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 5px;
+            color: #444;
+        }
+
+        .item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin: 15px 0;
+        }
+
+        .item-left {
+            display: flex;
+            align-items: center;
+        }
+
+        .item img {
+            width: 80px;
+            height: 80px;
+            border-radius: 8px;
+            margin-right: 15px;
+            object-fit: cover;
+        }
+
+        .item span {
+            color: #555;
+            font-size: 16px;
+        }
+
+        .price {
+            font-weight: bold;
+            color: #000;
+        }
+    </style>
+</head>
+<body>
+
+<div class="menu-container">
+    <h1>Delicious Bites</h1>
+
+    <div class="section">
+        <h2>Starters</h2>
+
+        <div class="item">
+            <div class="item-left">
+                <img src="springroll.jpg" alt="Veg Spring Rolls">
+                <span>Veg Spring Rolls</span>
+            </div>
+            <span class="price">₹120</span>
+        </div>
+
+        <div class="item">
+            <div class="item-left">
+                <img src="wings.jpg" alt="Chicken Wings">
+                <span>Chicken Wings</span>
+            </div>
+            <span class="price">₹180</span>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Main Course</h2>
+
+        <div class="item">
+            <div class="item-left">
+                <img src="paneer.jpg" alt="Paneer Butter Masala">
+                <span>Paneer Butter Masala</span>
+            </div>
+            <span class="price">₹220</span>
+        </div>
+
+        <div class="item">
+            <div class="item-left">
+                <img src="biryani.jpg" alt="Chicken Biryani">
+                <span>Chicken Biryani</span>
+            </div>
+            <span class="price">₹250</span>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Desserts</h2>
+
+        <div class="item">
+            <div class="item-left">
+                <img src="gulabjamun.jpg" alt="Gulab Jamun">
+                <span>Gulab Jamun</span>
+            </div>
+            <span class="price">₹90</span>
+        </div>
+
+        <div class="item">
+            <div class="item-left">
+                <img src="icecream.jpg" alt="Ice Cream">
+                <span>Ice Cream</span>
+            </div>
+            <span class="price">₹80</span>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
